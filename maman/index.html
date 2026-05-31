@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Pour Toi, Maman 💐</title>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,700;1,400;1,700&family=Lato:wght@300;400;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <canvas id="confetti-canvas"></canvas>
+  <div class="etoiles-haut">✦ ✧ ✦ ✧ ✦ ✧ ✦ ✧ ✦ ✧ ✦</div>
+  <div class="etoiles-bas">✦ ✧ ✦ ✧ ✦ ✧ ✦ ✧ ✦ ✧ ✦</div>
+
+  <main class="carte">
+
+    <header class="carte-header">
+      <span class="couronne" id="couronne" title="Clique pour célébrer !">👑</span>
+      <p class="sous-titre">✨ Bonne Fête des Mères ✨</p>
+      <h1 class="titre">
+        Pour Toi,
+        <em>Maman</em>
+      </h1>
+      <div class="separateur">
+        <span class="ligne"></span>
+        <span class="fleur">❧</span>
+        <span class="ligne"></span>
+      </div>
+    </header>
+
+    <div class="compteur-wrapper scroll-reveal">
+      <p class="compteur-label">✨ Compte à rebours — Fête des Mères 2026 ✨</p>
+      <div class="compteur-chiffres">
+        <div class="compteur-unite">
+          <span class="compteur-num" id="cpt-j">00</span>
+          <span class="compteur-mot">Jours</span>
+        </div>
+        <div class="compteur-unite">
+          <span class="compteur-num" id="cpt-h">00</span>
+          <span class="compteur-mot">Heures</span>
+        </div>
+        <div class="compteur-unite">
+          <span class="compteur-num" id="cpt-m">00</span>
+          <span class="compteur-mot">Minutes</span>
+        </div>
+        <div class="compteur-unite">
+          <span class="compteur-num" id="cpt-s">00</span>
+          <span class="compteur-mot">Secondes</span>
+        </div>
+      </div>
+    </div>
+
+    <section class="section-message scroll-reveal">
+      <p class="message-intro">
+        Aujourd'hui est un jour très spécial, un jour où je veux
+        te dire tout ce que mon cœur porte depuis si longtemps.
+      </p>
+    </section>
+
+    <section class="section-pardon scroll-reveal">
+      <h2 class="pardon-titre">
+        <span class="guillemet">"</span>
+        Maman, pardonne-moi
+        <span class="guillemet">"</span>
+      </h2>
+      <div class="pardon-texte">
+        <p>Je sais que je n'ai pas toujours été l'enfant parfait(e)
+        que tu méritais. Il y a eu des mots blessants, des moments
+        d'ingratitude, des silences trop longs et des erreurs
+        que je regrette profondément.</p>
+
+        <p>Tu as fait de ton mieux chaque jour pour me donner une éducation,
+        tes prières silencieuses, tes efforts pour mon évolution,
+        je n'ai pas su l'apprécier à sa juste valeur.</p>
+
+        <p>Pour toutes mes transgressions, mes mauvaises humeurs,
+        mes désobéissances, mes moments d'égoïsme et de maladresse —
+        du fond de mon cœur, je te demande <strong>pardon</strong>.</p>
+      </div>
+    </section>
+
+    <section class="section-amour scroll-reveal">
+      <span class="coeur-deco" id="coeur">💝</span>
+      <p class="amour-texte">Mais sache que derrière chaque erreur, il y avait l'envie de faire mieux,
+      ces démons que je n'arrivais pas à accepter.
+      Tu m'as pris comme j'étais.</p>
+      <p class="amour-texte">Aujourd'hui et chaque jour, je veux te dire :</p>
+      <p class="declaration">
+        Je t'aime,
+        <em>Maman ❤️</em>
+      </p>
+      <button class="btn-confetti" id="btn-fete">🎊 Célébrons ensemble !</button>
+    </section>
+
+    <section class="section-citation scroll-reveal">
+      <blockquote>
+        "Une mère n'est pas seulement celle qui donne la vie, mais aussi celle
+        qui aime avant même de connaître."
+      </blockquote>
+    </section>
+
+    <section class="section-musique scroll-reveal">
+      <p class="musique-titre">♪ La mélodie de mon amour pour toi ♪</p>
+      <div class="equalizer" id="eq"></div>
+    </section>
+
+    <footer class="carte-footer">
+      <div class="bouquet">💐🌸🌷🌺🌹</div>
+      <p class="signature">
+        Avec tout mon amour,<br>
+        ton enfant qui t'adore
+      </p>
+      <p class="date-fete">Fête des Mères 2026 ✨</p>
+    </footer>
+
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
